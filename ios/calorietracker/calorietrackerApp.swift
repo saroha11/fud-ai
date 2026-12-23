@@ -647,6 +647,10 @@ struct calorietrackerApp: App {
         // The same for food a shortcut edited or deleted.
         Task { [foodStore] in await DiaryShortcutService.retryPendingFoodHealth(in: foodStore) }
 
+        // Health may have been switched on since launch.
+        DayCoachService.shared.start()
+        Task { await DayCoachService.shared.refreshFromHealth() }
+
         healthKitManager.onImportedWorkoutsChanged = { [healthKitManager, importedHealthWorkoutStore] in
             healthKitManager.synchronizeImportedWorkoutsWithHealthKit { workouts, queryStart in
                 importedHealthWorkoutStore.synchronize(with: workouts, queryStart: queryStart)

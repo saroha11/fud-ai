@@ -15,6 +15,8 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         _ = WorkoutRestTimerController.shared
         QuickActionSettings.registerApplicationShortcuts()
         WatchSnapshotSync.shared.activate()
+        // Here, not in a view: Apple Health also launches the app in the background.
+        if !SimulatorTestEnvironment.isRunningTests { DayCoachService.shared.start() }
         return true
     }
 

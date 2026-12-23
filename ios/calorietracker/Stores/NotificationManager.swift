@@ -459,6 +459,13 @@ class NotificationManager {
             currentStreak: currentStreak
         )
 
+        DayCoachService.shared.updateFood(
+            eaten: foodStore.todayCalories,
+            protein: Int(foodStore.protein(for: .now).rounded()),
+            calorieGoal: profile.effectiveCalories,
+            proteinGoal: profile.effectiveProtein
+        )
+
         scheduleDailySummary(
             enabled: summaryEnabled,
             hour: summaryHour, minute: summaryMinute,

@@ -128,7 +128,8 @@ class HealthKitManager {
     /// v8: stepCount joined the read set for daily steps on Home.
     /// v9: workout samples joined the read set so Apple Watch / Health workouts
     /// can be imported into Fud AI without a Watch companion app.
-    private let typesVersion = 9
+    /// v10: sleep joined the read set for the day coach's morning plan.
+    private let typesVersion = 10
     private let typesVersionKey = "healthKitTypesVersion"
 
     /// Active-energy samples written for the workout diary are deliberately
@@ -252,6 +253,7 @@ class HealthKitManager {
         // rebuilding the food log from our own tagged samples after a reinstall.
         types.formUnion(nutritionTypeIdentifiers.map { HKQuantityType($0) })
         types.insert(HKObjectType.workoutType())
+        types.insert(HKCategoryType(.sleepAnalysis))
         return types
     }
 

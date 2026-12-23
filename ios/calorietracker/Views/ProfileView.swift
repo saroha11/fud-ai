@@ -788,6 +788,7 @@ struct ProfileView: View {
                 }
 
                 if settingsCategory == .workout {
+                DayCoachSettingsSection()
                 WorkoutLoggingSettingsSection()
                 }
 

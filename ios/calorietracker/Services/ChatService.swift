@@ -433,6 +433,8 @@ struct ChatService {
             lines.append("")
             lines.append(AIPrompts.text("coach.measurements", ["measurements": summary]))
         }
+        // Coach and the voice assistant both read this summary.
+        lines += DayCoach.contextLines(now: .now, week: .load(), snapshot: .load())
         return lines
     }
 

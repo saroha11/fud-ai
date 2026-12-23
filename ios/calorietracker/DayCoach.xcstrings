@@ -1,0 +1,142 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ %lld min" : {
+      "comment" : "A workout name and its length in minutes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ %2$lld min"
+          }
+        }
+      }
+    },
+    "%@ left." : {
+      "comment" : "Evening notification. The argument is energy with its unit, such as 700 kcal.",
+      "extractionState" : "manual"
+    },
+    "%lld h %lld min" : {
+      "comment" : "A duration in hours and minutes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld h %2$lld min"
+          }
+        }
+      }
+    },
+    "Day Coach" : {
+      "comment" : "Settings section title for the morning and evening notifications.",
+      "extractionState" : "manual"
+    },
+    "Done: %@" : {
+      "comment" : "Evening notification title on a rest day with a workout. The argument lists workouts.",
+      "extractionState" : "manual"
+    },
+    "Evening Check" : {
+      "comment" : "Settings row for the evening notification.",
+      "extractionState" : "manual"
+    },
+    "Food is right on target." : {
+      "comment" : "Evening notification when food is within 100 kcal over the target.",
+      "extractionState" : "manual"
+    },
+    "Food today: %@, %lld g protein." : {
+      "comment" : "End of the morning notification: the day's energy target with its unit, and the protein target.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Food today: %1$@, %2$lld g protein."
+          }
+        }
+      }
+    },
+    "Good rest day" : {
+      "comment" : "Evening notification title when no training was planned and none was done.",
+      "extractionState" : "manual"
+    },
+    "Morning Plan" : {
+      "comment" : "Settings row for the morning notification.",
+      "extractionState" : "manual"
+    },
+    "My Week" : {
+      "comment" : "Settings section title for the user's weekly training plan.",
+      "extractionState" : "manual"
+    },
+    "No food logged today. Tell me what you ate." : {
+      "comment" : "Evening notification when the food diary is empty.",
+      "extractionState" : "manual"
+    },
+    "Nothing is planned today. A walk is enough." : {
+      "comment" : "Morning notification on a planned rest day.",
+      "extractionState" : "manual"
+    },
+    "Rest" : {
+      "comment" : "Placeholder for a weekday without a plan. A noun: rest day.",
+      "extractionState" : "manual"
+    },
+    "Rest day" : {
+      "comment" : "Morning notification title on a day without training.",
+      "extractionState" : "manual"
+    },
+    "Separate activities with commas, such as Badminton, Weights. Leave a day empty to rest." : {
+      "comment" : "Settings footer under the weekly plan.",
+      "extractionState" : "manual"
+    },
+    "Still pending: %@" : {
+      "comment" : "Evening notification title. The argument lists planned activities not done yet.",
+      "extractionState" : "manual"
+    },
+    "Take it easy today" : {
+      "comment" : "Morning notification title after a very short night.",
+      "extractionState" : "manual"
+    },
+    "Today: %@" : {
+      "comment" : "Morning notification title. The argument is the user's own plan, such as Badminton + Weights.",
+      "extractionState" : "manual"
+    },
+    "Training done" : {
+      "comment" : "Evening notification title when everything planned was done.",
+      "extractionState" : "manual"
+    },
+    "Uses your week, Apple Watch workouts, sleep and food log. Needs Apple Health and Notifications." : {
+      "comment" : "Settings footer under the notification times.",
+      "extractionState" : "manual"
+    },
+    "You are %@ over. Take a walk and eat normally tomorrow." : {
+      "comment" : "Evening notification. The argument is energy with its unit, such as 300 kcal.",
+      "extractionState" : "manual"
+    },
+    "You missed weights yesterday. Add them today if you feel fresh." : {
+      "comment" : "Morning notification. Weights means strength training.",
+      "extractionState" : "manual"
+    },
+    "You slept %@, so keep it light." : {
+      "comment" : "Morning notification. The argument is a duration such as 5 h 30 min.",
+      "extractionState" : "manual"
+    },
+    "You slept %@. Good to go." : {
+      "comment" : "Morning notification. The argument is a duration such as 7 h 15 min.",
+      "extractionState" : "manual"
+    },
+    "You slept only %@. Skip hard training and take a walk." : {
+      "comment" : "Morning notification. The argument is a duration such as 4 h 0 min.",
+      "extractionState" : "manual"
+    },
+    "You still need %lld g protein." : {
+      "comment" : "Evening notification.",
+      "extractionState" : "manual"
+    },
+    "You trained %lld days in a row. Take today off or go for a walk." : {
+      "comment" : "Morning notification. The number is always 6 or more; vary it by plural where the language needs it.",
+      "extractionState" : "manual"
+    }
+  },
+  "version" : "1.1"
+}

@@ -76,6 +76,7 @@ private struct SettingsIndex {
                               "Allergens", "May Contain", "Labels", "Categories", "Ingredient Label"], "API key food facts", .products)
         add(.appPreferences, ["Tab Bar"], "tabs navigation order", .tabBar)
         add(.workout, ["Walk & Run", "Training Split", "RPE Scale", "Rest Timer"], "running walking exercise sets strength")
+        add(.workout, ["My Week", "Day Coach", "Morning Plan", "Evening Check"], "weekly plan reminder notification sleep watch", table: "DayCoach")
         add(.healthData, ["Apple Health", "Write Water to Apple Health"], "healthkit sync permissions watch workouts")
         add(.healthData, ["Bluetooth Scale", "Find My Scale", "Supported Scales"], "weight pairing", .scale, table: "BluetoothScale")
         add(.dataManagement, ["iCloud Backup", "Back up now", "Restore now", "Delete cloud backup"], "sync")

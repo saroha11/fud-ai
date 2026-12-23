@@ -1,5 +1,5 @@
-name: Mac check
-# Temporary: shows which hosted Macs this fork can get and which Xcode they carry.
+name: Linux check
+# Temporary: shows whether this fork gets any hosted machine at all.
 on:
   push:
     branches: [mac-check]
@@ -7,11 +7,7 @@ permissions:
   contents: read
 jobs:
   look:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-26, macos-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - run: sw_vers; ls -d /Applications/Xcode*; xcodebuild -version; xcrun simctl list runtimes
+      - run: uname -a
